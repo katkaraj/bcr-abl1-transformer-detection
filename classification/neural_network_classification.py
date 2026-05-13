@@ -96,7 +96,7 @@ optimizer = optim.Adam(model.parameters(), lr=0.001)
 # ---------------------------------------------------------
 # Trénování
 # ---------------------------------------------------------
-epochs = 50
+epochs = 200
 batch_size = 64
 
 for epoch in range(epochs):
